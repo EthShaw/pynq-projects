@@ -1,0 +1,1 @@
+ This is where I have jotted down notes that I find useful in my journey. It's not intended to be a technical reference for anyone but myself, though you could find it useful. I don't necessarily go back and correct errors, though so be wary. I find it helpful to record thoughts and issues I have so that future me can remember how and why I did things the way I did.
