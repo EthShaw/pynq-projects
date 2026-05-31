@@ -12,3 +12,18 @@ Make sure the two jumpers (highlighted in blue below) are in the correct positio
 Some other potentially useful articles:
 * [Add Pynq-Z2 board to Vivado - element14 Community](https://community.element14.com/technologies/fpga-group/b/blog/posts/add-pynq-z2-board-to-vivado)
 * [My first project on Zynq using Vivado from Scratch - PYNQ-Z2 - FPGA lover](https://fpgalover.com/boards/pynq-z2/90-my-first-project-on-zynq-using-vivado-from-scratch-pynq-z2)
+
+**To add PYNQ board files to Vivado:**
+
+UPDATE: You can also just hit "Refresh" on the Vivado board list page
+and the PYNQ-Z2 should show up. Notes on importing from files left below
+for posterity.
+
+1. Put the PYNQ board files somewhere on your disk (in this case I have them in `<repo root>/pynq-z2-board-files`).
+2. Edit `%APPDATA%/Xilinx/Vivado/init.tcl` (path different on non-Windows systems). Create it if it doesn't exist. Add the following line:
+```tcl
+set_param board.repoPaths [list "full/path/to/pynq/board/files/A.0]
+```
+3. Restart Vivado
+
+When you're creating a new project and get to the page for selecting your part or board, the pynq-z2 should show up in the boards list.
